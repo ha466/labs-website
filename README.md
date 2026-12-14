@@ -40,13 +40,14 @@ The build targets Nitro, so the same source deploys to any Nitro preset.
 
 **Vercel**
 
+`vercel.json` builds with `NITRO_PRESET=vercel`, which emits Vercel's Build
+Output API v3 into `.vercel/output`. Either connect the repository in the Vercel
+dashboard, or deploy a local build:
+
 ```sh
-NITRO_PRESET=vercel npm run build   # emits .vercel/output (Build Output API v3)
+NITRO_PRESET=vercel npm run build
 vercel deploy --prebuilt --prod
 ```
-
-Or connect the repository in the Vercel dashboard and let it build with
-`NITRO_PRESET=vercel` set as an environment variable.
 
 **Node host** (VPS, Docker, Fly, Render…)
 

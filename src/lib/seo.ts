@@ -1,5 +1,8 @@
 import { LAB } from "./lab";
 
+/** Canonical origin. Change here if the site moves to a custom domain. */
+export const SITE_URL = "https://mukkonam-labs.vercel.app";
+
 export const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalBusiness",
@@ -34,8 +37,8 @@ export const pageHead = (title: string, description: string, path: string) => ({
     { property: "og:title", content: title },
     { property: "og:description", content: description },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: path },
+    { property: "og:url", content: `${SITE_URL}${path}` },
     { name: "twitter:card", content: "summary_large_image" },
   ],
-  links: [{ rel: "canonical", href: path }],
+  links: [{ rel: "canonical", href: `${SITE_URL}${path}` }],
 });
