@@ -9,7 +9,11 @@ import { useArrivalScreen } from "./ArrivalScreen";
 export function LangToggle() {
   const { lang, setLang } = useLang();
   return (
-    <div role="group" aria-label="Language" className="inline-flex shrink-0 rounded-full border bg-card p-1 text-sm font-semibold">
+    <div
+      role="group"
+      aria-label="Language"
+      className="inline-flex shrink-0 rounded-full border bg-card p-1 text-sm font-semibold"
+    >
       {(["ta", "en"] as const).map((l) => (
         <button
           key={l}
@@ -39,25 +43,53 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 border-b bg-background/90 backdrop-blur">
       <div className="container-site flex h-18 items-center justify-between gap-4 py-2">
         <Link to="/" className="flex min-w-0 items-center gap-3">
-          <img src={logo.url} alt="Mukkonam Labs logo" className="h-12 w-12 shrink-0 rounded-lg bg-card object-contain" />
+          <img
+            src={logo.url}
+            alt="Mukkonam Labs logo"
+            className="h-12 w-12 shrink-0 rounded-lg bg-card object-contain"
+          />
           <span className="min-w-0 leading-tight">
-            <span className="block truncate font-extrabold tracking-tight text-primary-deep">MUKKONAM LABS</span>
-            <span className="block truncate text-xs text-muted-foreground">{t("Diagnostic Laboratory", "இரத்தப் பரிசோதனை நிலையம்")}</span>
+            <span className="block truncate font-extrabold tracking-tight text-primary-deep">
+              MUKKONAM LABS
+            </span>
+            <span className="block truncate text-xs text-muted-foreground">
+              {t("Diagnostic Laboratory", "இரத்தப் பரிசோதனை நிலையம்")}
+            </span>
           </span>
         </Link>
         <nav className="hidden items-center gap-1 lg:flex">
           {links.map((l) => (
-            <Link key={l.to} to={l.to} activeOptions={{ exact: true }} className="whitespace-nowrap rounded-full px-4 py-2 font-medium text-muted-foreground hover:text-foreground" activeProps={{ className: "bg-secondary !text-primary-deep" }}>
+            <Link
+              key={l.to}
+              to={l.to}
+              activeOptions={{ exact: true }}
+              className="whitespace-nowrap rounded-full px-4 py-2 font-medium text-muted-foreground hover:text-foreground"
+              activeProps={{ className: "bg-secondary !text-primary-deep" }}
+            >
               {l.label}
             </Link>
           ))}
         </nav>
         <div className="flex items-center gap-2">
-          <button type="button" onClick={showArrival} className="rounded-full border px-3 py-2 text-sm font-semibold">{t("Language", "மொழி")}</button>
-          <a href={telHref(LAB.phones[1] ?? "")} className="hidden items-center gap-2 rounded-full bg-primary px-4 py-2 font-semibold text-primary-foreground md:inline-flex">
+          <button
+            type="button"
+            onClick={showArrival}
+            className="rounded-full border px-3 py-2 text-sm font-semibold"
+          >
+            {t("Language", "மொழி")}
+          </button>
+          <a
+            href={telHref(LAB.phones[1] ?? "")}
+            className="hidden items-center gap-2 rounded-full bg-primary px-4 py-2 font-semibold text-primary-foreground md:inline-flex"
+          >
             <Phone className="h-4 w-4" /> {t("Call", "அழைக்க")}
           </a>
-          <button type="button" className="rounded-lg border p-2 lg:hidden" aria-label="Menu" onClick={() => setOpen(!open)}>
+          <button
+            type="button"
+            className="rounded-lg border p-2 lg:hidden"
+            aria-label="Menu"
+            onClick={() => setOpen(!open)}
+          >
             {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
         </div>
@@ -66,7 +98,13 @@ export function SiteHeader() {
         <div className="border-t bg-background lg:hidden">
           <nav className="container-site flex flex-col gap-1 py-3" onClick={() => setOpen(false)}>
             {links.map((l) => (
-              <Link key={l.to} to={l.to} className="rounded-lg px-3 py-2 font-medium" activeOptions={{ exact: true }} activeProps={{ className: "bg-secondary text-primary-deep" }}>
+              <Link
+                key={l.to}
+                to={l.to}
+                className="rounded-lg px-3 py-2 font-medium"
+                activeOptions={{ exact: true }}
+                activeProps={{ className: "bg-secondary text-primary-deep" }}
+              >
                 {l.label}
               </Link>
             ))}
@@ -84,23 +122,38 @@ export function SiteFooter() {
       <div className="container-site grid gap-8 py-12 md:grid-cols-3">
         <div>
           <p className="text-lg font-extrabold">MUKKONAM LABS</p>
-          <p className="mt-2 opacity-80">{t("Accurate results, better health.", "உங்கள் ஆரோக்கியம்... எங்கள் பொறுப்பு.")}</p>
+          <p className="mt-2 opacity-80">
+            {t("Accurate results, better health.", "உங்கள் ஆரோக்கியம்... எங்கள் பொறுப்பு.")}
+          </p>
         </div>
         <div>
           <p className="font-semibold">{t("Call us", "அழைக்கவும்")}</p>
           <ul className="mt-2 space-y-1">
             {LAB.phones.map((p) => (
-              <li key={p}><a className="opacity-85 hover:opacity-100" href={telHref(p)}>{p}</a></li>
+              <li key={p}>
+                <a className="opacity-85 hover:opacity-100" href={telHref(p)}>
+                  {p}
+                </a>
+              </li>
             ))}
           </ul>
         </div>
         <div>
           <p className="font-semibold">{t("Visit us", "முகவரி")}</p>
           <p className="mt-2 opacity-85">{t(LAB.addressEn, LAB.addressTa)}</p>
-          <a href={LAB.mapUrl} target="_blank" rel="noreferrer" className="mt-2 inline-block underline underline-offset-4">{t("Get directions", "வழி காட்டி")}</a>
+          <a
+            href={LAB.mapUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="mt-2 inline-block underline underline-offset-4"
+          >
+            {t("Get directions", "வழி காட்டி")}
+          </a>
         </div>
       </div>
-      <p className="container-site border-t border-primary-foreground/15 py-4 text-sm opacity-70">© {new Date().getFullYear()} Mukkonam Labs</p>
+      <p className="container-site border-t border-primary-foreground/15 py-4 text-sm opacity-70">
+        © {new Date().getFullYear()} Mukkonam Labs
+      </p>
     </footer>
   );
 }

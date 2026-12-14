@@ -13,7 +13,10 @@ export function TimeGreeting() {
     return () => window.removeEventListener("focus", update);
   }, []);
   return (
-    <p data-testid="time-greeting" className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-secondary px-4 py-2 text-sm font-semibold text-secondary-foreground">
+    <p
+      data-testid="time-greeting"
+      className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-secondary px-4 py-2 text-sm font-semibold text-secondary-foreground"
+    >
       <Sun aria-hidden="true" className="h-4 w-4 shrink-0" />
       {t(greeting.en, greeting.ta)}
     </p>

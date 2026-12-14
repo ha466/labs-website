@@ -5,8 +5,10 @@ export const LAB = {
   headQual: "DPT, DMLT",
   hoursEn: "6:30 am–9:00 pm, every day",
   hoursTa: "காலை 6:30–இரவு 9:00, தினமும்",
-  addressEn: "Balaji Complex, Mukkonam, Udumalaipettai to Pollachi Main Rd, Udumalaipettai, Tamil Nadu 642122",
-  addressTa: "Balaji Complex, Mukkonam, Udumalaipettai to Pollachi Main Rd, Udumalaipettai, Tamil Nadu 642122",
+  addressEn:
+    "Balaji Complex, Mukkonam, Udumalaipettai to Pollachi Main Rd, Udumalaipettai, Tamil Nadu 642122",
+  addressTa:
+    "Balaji Complex, Mukkonam, Udumalaipettai to Pollachi Main Rd, Udumalaipettai, Tamil Nadu 642122",
   mapUrl: "https://share.google/UfnNsKQ3QjT2BQbBu",
   whatsapp: "919842386473",
   phones: ["90259 17423", "98423 86473", "97919 59533"],

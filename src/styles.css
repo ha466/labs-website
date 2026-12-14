@@ -112,7 +112,17 @@
   --sidebar-accent-foreground: oklch(0.208 0.042 265.755);
   --sidebar-border: oklch(0.929 0.013 255.508);
   --sidebar-ring: oklch(0.704 0.04 256.788);
-  --gradient-hero: radial-gradient(ellipse at 85% 10%, color-mix(in oklab, var(--accent) 22%, transparent), transparent 55%), radial-gradient(ellipse at 0% 100%, color-mix(in oklab, var(--primary) 20%, transparent), transparent 60%);
+  --gradient-hero:
+    radial-gradient(
+      ellipse at 85% 10%,
+      color-mix(in oklab, var(--accent) 22%, transparent),
+      transparent 55%
+    ),
+    radial-gradient(
+      ellipse at 0% 100%,
+      color-mix(in oklab, var(--primary) 20%, transparent),
+      transparent 60%
+    );
   --shadow-soft: 0 12px 40px -18px color-mix(in oklab, var(--primary-deep) 35%, transparent);
 }
 
@@ -127,8 +137,16 @@
     font-family: var(--font-sans);
     line-height: 1.6;
   }
-  html[lang="ta"] body { font-family: var(--font-tamil); line-height: 1.75; }
-  html[lang="ta"] h1, html[lang="ta"] h2, html[lang="ta"] h3 { line-height: 1.4; letter-spacing: 0; }
+  html[lang="ta"] body {
+    font-family: var(--font-tamil);
+    line-height: 1.75;
+  }
+  html[lang="ta"] h1,
+  html[lang="ta"] h2,
+  html[lang="ta"] h3 {
+    line-height: 1.4;
+    letter-spacing: 0;
+  }
 }
 
 @utility container-site {
@@ -136,6 +154,10 @@
   max-width: 88rem;
   margin-inline: auto;
   padding-inline: 1rem;
-  @media (min-width: 640px) { padding-inline: 1.5rem; }
-  @media (min-width: 1024px) { padding-inline: 2.5rem; }
+  @media (min-width: 640px) {
+    padding-inline: 1.5rem;
+  }
+  @media (min-width: 1024px) {
+    padding-inline: 2.5rem;
+  }
 }

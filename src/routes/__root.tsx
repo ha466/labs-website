@@ -85,10 +85,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Mukkonam Labs – Diagnostic Laboratory, Mukkonam" },
-      { name: "description", content: "Mukkonam Labs: fully automated blood testing, health packages and home collection in Mukkonam. Led by R. Yaswin Prasath DPT, DMLT." },
+      {
+        name: "description",
+        content:
+          "Mukkonam Labs: fully automated blood testing, health packages and home collection in Mukkonam. Led by R. Yaswin Prasath DPT, DMLT.",
+      },
       { name: "author", content: "Mukkonam Labs" },
       { property: "og:title", content: "Mukkonam Labs – Diagnostic Laboratory, Mukkonam" },
-      { property: "og:description", content: "Mukkonam Labs: fully automated blood testing, health packages and home collection in Mukkonam. Led by R. Yaswin Prasath DPT, DMLT." },
+      {
+        property: "og:description",
+        content:
+          "Mukkonam Labs: fully automated blood testing, health packages and home collection in Mukkonam. Led by R. Yaswin Prasath DPT, DMLT.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -100,7 +108,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "icon", href: "/favicon.png", type: "image/png" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap",
+      },
     ],
   }),
   shellComponent: RootShell,
@@ -131,13 +142,13 @@ function RootComponent() {
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <LangProvider>
         <ArrivalScreen>
-        <div className="flex min-h-screen flex-col">
-          <SiteHeader />
-          <main className="flex-1">
-            <Outlet />
-          </main>
-          <SiteFooter />
-        </div>
+          <div className="flex min-h-screen flex-col">
+            <SiteHeader />
+            <main className="flex-1">
+              <Outlet />
+            </main>
+            <SiteFooter />
+          </div>
         </ArrivalScreen>
       </LangProvider>
     </QueryClientProvider>

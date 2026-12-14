@@ -5,7 +5,8 @@ export const localBusinessSchema = {
   "@type": "MedicalBusiness",
   name: LAB.nameEn,
   alternateName: [LAB.nameTa, "MukkonamLabs"],
-  description: "Blood testing and health packages in Mukkonam, serving Udumalaipettai (Udumalai) and Pollachi.",
+  description:
+    "Blood testing and health packages in Mukkonam, serving Udumalaipettai (Udumalai) and Pollachi.",
   telephone: "+919842386473",
   address: {
     "@type": "PostalAddress",

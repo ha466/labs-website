@@ -26,13 +26,13 @@ npm install
 npm run dev        # http://localhost:8080
 ```
 
-| Script | What it does |
-| --- | --- |
-| `npm run dev` | Vite dev server with HMR |
-| `npm run build` | Production build into `.output/` (Node server) |
-| `npm run preview` | Preview the production build |
-| `npm test` | Vitest unit tests |
-| `npm run lint` | ESLint |
+| Script            | What it does                                   |
+| ----------------- | ---------------------------------------------- |
+| `npm run dev`     | Vite dev server with HMR                       |
+| `npm run build`   | Production build into `.output/` (Node server) |
+| `npm run preview` | Preview the production build                   |
+| `npm test`        | Vitest unit tests                              |
+| `npm run lint`    | ESLint                                         |
 
 ## Deploying
 
