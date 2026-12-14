@@ -1,8 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Check, Search } from "lucide-react";
 import { useState } from "react";
-import mini from "@/assets/mini.jpg.asset.json";
-import regular from "@/assets/regular.jpg.asset.json";
 import { useT } from "@/lib/i18n";
 import { PACKAGES, TESTS } from "@/lib/prices";
 import { pageHead } from "@/lib/seo";
@@ -37,11 +35,6 @@ function Pricing() {
             </Link>
           </div>
         ))}
-      </div>
-
-      <div className="mt-10 grid gap-6 sm:grid-cols-2">
-        <img src={regular.url} alt="Regular Health Package poster" loading="lazy" className="w-full rounded-2xl border" />
-        <img src={mini.url} alt="Mini Health Package poster" loading="lazy" className="w-full rounded-2xl border" />
       </div>
 
       <div className="mt-16 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">

@@ -1,8 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Activity, ArrowRight, Clock, Droplets, Home, MapPin, MessageCircle, ShieldCheck, Sparkles } from "lucide-react";
-import logo from "@/assets/logo.png.asset.json";
-import machines from "@/assets/machines.jpg.asset.json";
-import doctor from "@/assets/doctor.jpg.asset.json";
+import { doctor, logo, machines } from "@/lib/assets";
 import { LAB } from "@/lib/lab";
 import { useT } from "@/lib/i18n";
 import { localBusinessSchema, pageHead } from "@/lib/seo";

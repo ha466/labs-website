@@ -1,7 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Activity, Droplets, FlaskConical, Microscope } from "lucide-react";
-import doctor from "@/assets/doctor.jpg.asset.json";
-import machines from "@/assets/machines.jpg.asset.json";
+import { doctor, machines } from "@/lib/assets";
 import { useT } from "@/lib/i18n";
 import { pageHead } from "@/lib/seo";
 

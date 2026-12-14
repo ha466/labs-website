@@ -11,7 +11,7 @@ import {
 import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
-import { reportLovableError } from "../lib/lovable-error-reporting";
+import { reportError } from "../lib/report-error";
 import { LangProvider } from "../lib/i18n";
 import { SiteHeader, SiteFooter } from "../components/SiteHeader";
 import { ArrivalScreen } from "../components/ArrivalScreen";
@@ -42,7 +42,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
   const router = useRouter();
   useEffect(() => {
-    reportLovableError(error, { boundary: "tanstack_root_error_component" });
+    reportError(error, { boundary: "tanstack_root_error_component" });
   }, [error]);
 
   return (
@@ -86,12 +86,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Mukkonam Labs – Diagnostic Laboratory, Mukkonam" },
       { name: "description", content: "Mukkonam Labs: fully automated blood testing, health packages and home collection in Mukkonam. Led by R. Yaswin Prasath DPT, DMLT." },
-      { name: "author", content: "Lovable" },
+      { name: "author", content: "Mukkonam Labs" },
       { property: "og:title", content: "Mukkonam Labs – Diagnostic Laboratory, Mukkonam" },
       { property: "og:description", content: "Mukkonam Labs: fully automated blood testing, health packages and home collection in Mukkonam. Led by R. Yaswin Prasath DPT, DMLT." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
       {

@@ -1,8 +1,6 @@
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
 import { ArrowRight, Languages } from "lucide-react";
-import logo from "@/assets/logo.png.asset.json";
-import machines from "@/assets/machines.jpg.asset.json";
-import doctor from "@/assets/doctor.jpg.asset.json";
+import { doctor, logo, machines } from "@/lib/assets";
 import { useT } from "@/lib/i18n";
 import { LangToggle } from "./SiteHeader";
 import { TimeGreeting } from "./TimeGreeting";

@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { Menu, Phone, X } from "lucide-react";
 import { useState } from "react";
-import logo from "@/assets/logo.png.asset.json";
+import { logo } from "@/lib/assets";
 import { LAB, telHref } from "@/lib/lab";
 import { useLang, useT } from "@/lib/i18n";
 import { useArrivalScreen } from "./ArrivalScreen";
@@ -47,7 +47,7 @@ export function SiteHeader() {
         </Link>
         <nav className="hidden items-center gap-1 lg:flex">
           {links.map((l) => (
-            <Link key={l.to} to={l.to} activeOptions={{ exact: true }} className="rounded-full px-4 py-2 font-medium text-muted-foreground hover:text-foreground" activeProps={{ className: "bg-secondary !text-primary-deep" }}>
+            <Link key={l.to} to={l.to} activeOptions={{ exact: true }} className="whitespace-nowrap rounded-full px-4 py-2 font-medium text-muted-foreground hover:text-foreground" activeProps={{ className: "bg-secondary !text-primary-deep" }}>
               {l.label}
             </Link>
           ))}
